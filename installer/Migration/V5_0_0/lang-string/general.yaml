@@ -765,7 +765,7 @@ langStrings:
     value: 'Launching Soon'
     unitId: launching_soon
   -
-    value: 'This page is currently under development for OrangeHRM OS 5.0.'
+    value: 'This page is currently under development for OrangeHRM 5.0.'
     unitId: this_page_is_being_developed
   -
     value: "to download the latest stable release, which includes all of OrangeHRM's features."

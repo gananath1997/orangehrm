@@ -14,7 +14,7 @@ GetOne:
     query: [ ]
     data:
       companyName: 'Orange HRM'
-      productName: 'OrangeHRM OS'
+      productName: 'OrangeHRM'
       version: '5.7'
       numberOfActiveEmployee: 3
       numberOfPastEmployee: 0
